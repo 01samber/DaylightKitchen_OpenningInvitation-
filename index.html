@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#D7EAF3" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Daylight Kitchen" />
+    <meta
+      name="description"
+      content="Join Daylight Kitchen for our official opening on Saturday, December 19th at 6:00 PM."
+    />
+    <meta property="og:title" content="You're invited · Daylight Kitchen" />
+    <meta
+      property="og:description"
+      content="Our little dream is growing. Join us for the official opening on Saturday, December 19th at 6:00 PM."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="Assets/mirror.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>You're Invited · Daylight Kitchen Opening</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="Assets/mirror.jpg" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=12" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="orb orb-c"></span>
+      <span class="orb orb-d"></span>
+    </div>
+
+    <main class="app" id="app">
+      <div class="veil" id="veil" aria-hidden="true"></div>
+
+      <section class="screen cover is-active" id="screen-cover" data-screen="cover">
+        <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+        <div class="sky-glow" aria-hidden="true"></div>
+        <div class="sun-wrap reveal" aria-hidden="true">
+          <div class="sun-rays"></div>
+          <div class="sun-rays sun-rays-slow"></div>
+          <div class="sun"></div>
+        </div>
+        <p class="eyebrow reveal">Official Opening</p>
+        <h1 class="brand reveal">Daylight<br />Kitchen</h1>
+        <p class="cover-invite reveal">You're invited</p>
+        <div class="blue-rule reveal" aria-hidden="true"></div>
+        <p class="cover-date reveal">Saturday, December 19th · 6:00 PM</p>
+        <button class="open-btn reveal" id="openInvitation" type="button">
+          <span class="btn-shine" aria-hidden="true"></span>
+          <span>Open invitation</span>
+        </button>
+      </section>
+
+      <section class="screen invite" id="screen-invite" data-screen="invite" hidden>
+        <div class="glass-rail" data-scroll="invite" aria-hidden="true">
+          <span class="glass-thumb"></span>
+        </div>
+        <div class="invite-scroll">
+          <header class="hero">
+            <img
+              class="hero-photo"
+              src="Assets/mirror.jpg"
+              alt="Daylight Kitchen, ready for opening night"
+            />
+            <div class="hero-shade"></div>
+            <div class="hero-copy">
+              <p class="eyebrow light">You're invited</p>
+              <h2>Daylight Kitchen</h2>
+              <p>Official Opening Celebration</p>
+            </div>
+          </header>
+
+          <figure class="polaroid">
+            <img
+              src="Assets/selfie.jpg"
+              alt="A Daylight Kitchen salad bowl, ready to serve"
+            />
+            <figcaption>See you on the sunny side</figcaption>
+          </figure>
+
+          <article class="letter">
+            <p class="letter-kicker fade-up">With love, from our kitchen</p>
+            <h3 class="fade-up">Our little dream is growing,<br />and so is our family.</h3>
+            <p class="fade-up">
+              As Daylight Kitchen continues to grow, little by little, we’d love
+              for you to be part of our journey and our growing family.
+            </p>
+            <p class="fade-up">Join us as we celebrate our official opening!</p>
+
+            <div class="event-card fade-up">
+              <div>
+                <span>Date</span>
+                <strong>Saturday, December 19th</strong>
+              </div>
+              <div>
+                <span>Time</span>
+                <strong>6:00 PM</strong>
+              </div>
+            </div>
+
+            <p class="fade-up">
+              We’ve got a few surprises waiting for you, and we can’t wait to
+              celebrate this special evening together!
+            </p>
+            <p class="fade-up">
+              Reserve your spot in advance and choose your favorite item from
+              our menu when making your reservation. We’ll have it ready just
+              for you!
+            </p>
+            <p class="signoff fade-up">See you on the sunny side!</p>
+            <p class="signature fade-up">With love,<br /><em>Daylight Kitchen</em></p>
+          </article>
+        </div>
+
+        <div class="invite-cta">
+          <button class="attend-btn" id="attendBtn" type="button">
+            <span class="attend-shine" aria-hidden="true"></span>
+            <span class="attend-label">Attending</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="screen rsvp" id="screen-rsvp" data-screen="rsvp" hidden>
+        <header class="rsvp-top">
+          <button class="back-btn" id="backBtn" type="button" aria-label="Back to invitation">
+            ←
+          </button>
+          <div>
+            <p class="eyebrow">Opening reservation</p>
+            <h2>Your table awaits</h2>
+          </div>
+        </header>
+
+        <div class="glass-rail" data-scroll="rsvp" aria-hidden="true">
+          <span class="glass-thumb"></span>
+        </div>
+        <div class="rsvp-scroll">
+          <div class="event-chip">
+            <span>Saturday, December 19th</span>
+            <span>6:00 PM</span>
+          </div>
+          <p class="rsvp-lead">
+            Tell us how many guests are coming, then choose how many of each
+            salad you’d like ready for the opening.
+          </p>
+
+          <section class="panel guest-panel">
+            <div class="guest-copy">
+              <span class="guest-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="18" cy="16" r="6" fill="#4F87A0"/>
+                  <circle cx="31" cy="18" r="5" fill="#7EADC4"/>
+                  <path d="M8 36c1.2-7 5.2-10 10-10s8.8 3 10 10" stroke="#4F87A0" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M26 36c.8-5.2 3.6-8 8-8 3.2 0 5.8 1.6 7.2 4.6" stroke="#7EADC4" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div>
+                <h3>Guests attending</h3>
+                <p>Including yourself</p>
+              </div>
+            </div>
+            <div class="stepper guest-stepper" data-stepper="guests">
+              <button type="button" class="step-btn" data-dir="-1" aria-label="Fewer guests">−</button>
+              <output id="guestCount" aria-live="polite">1</output>
+              <button type="button" class="step-btn" data-dir="1" aria-label="More guests">+</button>
+            </div>
+          </section>
+
+          <section class="panel menu-panel">
+            <div class="panel-head">
+              <h3>Pre-order salads</h3>
+              <p>We’ll have your order ready</p>
+            </div>
+            <ul class="salad-list" id="saladList"></ul>
+          </section>
+
+          <p class="form-note" id="formNote" hidden></p>
+        </div>
+
+        <div class="rsvp-cta">
+          <div class="order-summary">
+            <span id="guestSummary">1 guest</span>
+            <span id="orderTotal">0 salads selected</span>
+          </div>
+          <button class="whatsapp-btn" id="sendBtn" type="button">
+            <span class="btn-shine" aria-hidden="true"></span>
+            Confirm &amp; send on WhatsApp
+          </button>
+        </div>
+      </section>
+
+      <div class="send-overlay" id="sendOverlay" hidden>
+        <div class="send-card">
+          <div class="send-sun" aria-hidden="true"></div>
+          <p>Opening WhatsApp</p>
+          <span>Your reservation is ready to send</span>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js?v=12" charset="UTF-8"></script>
+  </body>
+</html>
