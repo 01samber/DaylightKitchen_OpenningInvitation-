@@ -7,7 +7,6 @@ const SALADS = [
   {
     id: "tropical",
     name: "Tropical Crab Salad",
-    note: "Crab, mango and citrus",
     icon: `
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <ellipse cx="32" cy="50" rx="18" ry="5" fill="#D7EAF3"/>
@@ -25,7 +24,6 @@ const SALADS = [
   {
     id: "caesar",
     name: "Chicken Caesar Salad",
-    note: "Chicken, romaine and parmesan",
     icon: `
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <ellipse cx="32" cy="50" rx="18" ry="5" fill="#D7EAF3"/>
@@ -40,7 +38,6 @@ const SALADS = [
   {
     id: "bbq",
     name: "Smokey BBQ Mango Chicken Salad",
-    note: "Chicken, mango and smoke",
     icon: `
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <ellipse cx="32" cy="50" rx="18" ry="5" fill="#D7EAF3"/>
@@ -55,7 +52,6 @@ const SALADS = [
   {
     id: "cobb",
     name: "Shrimp Cobb Salad",
-    note: "Shrimp, egg and avocado",
     icon: `
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
         <ellipse cx="32" cy="50" rx="18" ry="5" fill="#D7EAF3"/>
@@ -161,7 +157,6 @@ function renderSalads() {
         <span class="salad-icon">${salad.icon}</span>
         <div class="salad-copy">
           <h4>${salad.name}</h4>
-          <p>${salad.note}</p>
         </div>
         <div class="stepper" data-salad="${salad.id}">
           <button type="button" class="step-btn" data-dir="-1" aria-label="Fewer ${salad.name}">−</button>

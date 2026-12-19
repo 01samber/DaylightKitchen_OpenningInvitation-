@@ -860,12 +860,6 @@ img {
   color: var(--sky-ink);
 }
 
-.salad-copy p {
-  margin: 3px 0 0;
-  color: var(--muted);
-  font-size: 0.74rem;
-}
-
 .salad-item .stepper {
   gap: 6px;
 }
