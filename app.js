@@ -211,7 +211,7 @@ function buildMessage() {
     "",
     "Yes, I will be attending the official opening!",
     "",
-    "Saturday, December 19th | 6:00 PM",
+    "Saturday, January 16th | 6:00 PM",
     `Number of people attending: ${state.guests}`,
     "",
     "Pre-order:",
